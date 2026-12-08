@@ -1,8 +1,72 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Welcome to RaceDay";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<style>
+    
+    body {
+        background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);
+        color: white;
+        height: 100vh;
+    }
+    
+    .landing-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        padding: 50px 40px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-custom-primary {
+        background-color: #ff5722;
+        color: white;
+        font-weight: bold;
+        border-radius: 30px;
+        padding: 12px 30px;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-custom-primary:hover {
+        background-color: #e64a19;
+        transform: translateY(-2px);
+        color: white;
+    }
+
+    .btn-custom-outline {
+        border: 2px solid white;
+        color: white;
+        font-weight: bold;
+        border-radius: 30px;
+        padding: 12px 30px;
+        transition: all 0.3s ease;
+    }
+
+    .btn-custom-outline:hover {
+        background-color: white;
+        color: #1e1e2f;
+        transform: translateY(-2px);
+    }
+</style>
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 80vh;">
+    <div class="col-md-8 col-lg-6 text-center landing-card">
+        
+        <h1 class="display-3 fw-bold mb-3" style="color: #ff5722;">RaceDay </h1>
+        <p class="lead mb-5">The ultimate platform to manage, track, and dominate your running events.</p>
+        
+        <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+            <a asp-controller="Account" asp-action="Login" class="btn btn-custom-primary btn-lg">
+                Login to Dashboard
+            </a>
+            <a asp-controller="Account" asp-action="Register" class="btn btn-custom-outline btn-lg">
+                Create an Account
+            </a>
+        </div>
+
+        <p class="mt-5 text-muted" style="font-size: 0.9rem;">
+            Welcome back! Please sign in to continue.
+        </p>
+    </div>
 </div>
