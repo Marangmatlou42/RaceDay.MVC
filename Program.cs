@@ -10,7 +10,7 @@ builder.Services.AddScoped<ApiClient>();
 builder.Services.AddHttpClient("RaceDayApi", client =>
 {
     // Point this to your API's port
-    client.BaseAddress = new Uri(builder.Configuration["ApiSettings:BaseUrl"] ?? "https://localhost:7248/");
+    client.BaseAddress = new Uri(builder.Configuration["ApiSettings:BaseUrl"] ?? "http://localhost:5078/");
 });
 
 builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme)
